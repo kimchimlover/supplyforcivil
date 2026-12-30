@@ -1,14 +1,13 @@
 {
   "date": "2026-12-31",
-  "file": "EnlistSubsidy-Setup-2.0.0.exe",
+  "file": "EnlistSubsidy-Setup-2.1.0.exe",
   "notes": [
-    "화면과 사용 순서를 새로 만듦",
-    "숫자가 나온 까닭을 쉬운 말로 설명하는 리포트 추가",
-    "원본 갱신본 저장과 사람 찾기 추가",
-    "프로그램 안에서 새 버전 알림과 업데이트"
+    "어떤 파일을 어떤 순서로 넣을지 6단계로 안내",
+    "받아야 할 코나 지급내역의 등록명을 화면에 표시",
+    "이름이 같은 지급내역 여러 개를 한꺼번에 넣을 수 있음"
   ],
-  "sha256": "73c6c0a46ceb32cdcacabb1aa8cdb22049eefa696b16c0ba14124e7afbd78614",
-  "sig": "Sh2kQJ2PT/knFyLs0XVQHytmGM41GYgFooUMDd/Xd2fM/BDrQ3OeemXJ8eLNzipP4zHo8ff8hueUi7UzFLIQAg==",
-  "size": 4958905,
-  "version": "2.0.0"
+  "sha256": "aab68506e2d4638ec132ad9094e2e7b7d22512b2f401412cc324385b21fb200c",
+  "sig": "gZvgQSFE8RGgoG5/nQ2vdh8ZkW6uV/2zQQH+VfdzjaQsY0LsSssFo3bpWorAks9OQ3X5JcDGjqiyPd44RYdlDA==",
+  "size": 4914219,
+  "version": "2.1.0"
 }
