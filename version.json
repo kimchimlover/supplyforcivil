@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-31",
+  "file": "EnlistSubsidy-Setup-2.0.0.exe",
+  "notes": [
+    "화면과 사용 순서를 새로 만듦",
+    "숫자가 나온 까닭을 쉬운 말로 설명하는 리포트 추가",
+    "원본 갱신본 저장과 사람 찾기 추가",
+    "프로그램 안에서 새 버전 알림과 업데이트"
+  ],
+  "sha256": "73c6c0a46ceb32cdcacabb1aa8cdb22049eefa696b16c0ba14124e7afbd78614",
+  "sig": "Sh2kQJ2PT/knFyLs0XVQHytmGM41GYgFooUMDd/Xd2fM/BDrQ3OeemXJ8eLNzipP4zHo8ff8hueUi7UzFLIQAg==",
+  "size": 4958905,
+  "version": "2.0.0"
+}
