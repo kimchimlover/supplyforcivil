@@ -1,2 +1,4 @@
 *.exe binary
+*.zip binary
+*.pdf binary
 version.json text eol=lf
