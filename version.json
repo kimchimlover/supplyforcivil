@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.5.0.exe",
+  "file": "EnlistSubsidy-Setup-2.6.0.exe",
   "notes": [
-    "파일 넣기, 확인하기, 저장하기 3단계로 줄인 새 화면"
+    "달 폴더에 자료를 모으고 완료율과 부족한 점을 보여 주는 첫 화면"
   ],
-  "sha256": "a441555264807314e69f571f8f733e6ecb4ffd88846967390107d0958ab201eb",
-  "sig": "Snu7SlAMRQbwdexwQyvCOfPueEC0O9/TKgxr4IEHk8VhpL+F3ViM14KX49wkb6p5AKRS1znpVkxNbL5RPNjVAA==",
-  "size": 5896040,
-  "version": "2.5.0"
+  "sha256": "f2e1f0d75f09bc518a8d2f110bc610ff8bdc7021bf02021fc4c65ab24493f3a8",
+  "sig": "hBY1mUNR/Vr5rmEGz7H8ehVnSS32snZlqKtXTpEKlvJxo2VOa7fSenhQT699LWWtaGdbwZHJ3E4Ufqi/e9OcBA==",
+  "size": 5973548,
+  "version": "2.6.0"
 }
