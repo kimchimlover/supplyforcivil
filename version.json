@@ -1,11 +1,14 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.6.4.exe",
+  "file": "EnlistSubsidy-Setup-2.7.0.exe",
   "notes": [
-    "저장한 파일 옆에 폴더 열기 단추를 넣음"
+    "지난 결재 공문(ODT)을 한 번 넣어 두면 같은 서식의 한글 공문을 만들어 저장",
+    "신청자 명단을 프로그램에서 등록하고 고칠 수 있음. 지금 쓰는 현황 엑셀과 견주며 함께 사용",
+    "저장하기 화면을 새로 짜서 빠진 일과 저장한 뒤 할 일을 순서대로 안내",
+    "저장하는 시간을 절반으로 줄임"
   ],
-  "sha256": "f845a034a1c3aef2156a6d6fb31de27ea7a5ee6ccf85ae65f4eddf43f382c881",
-  "sig": "CnqVQY8bJ3WDzPrSvFUdJc9RgvfPDPsvjffX85+UT5uwrk5zDONrgQ4wkI/Xk2m+8Ech9zqXE+JawpJaJByIDw==",
-  "size": 6070116,
-  "version": "2.6.4"
+  "sha256": "6cbc6bdc628ef084741ea1f8f49aff500d97fbea5a7bad35abf088b6202cf44a",
+  "sig": "2WrsO/UrteN9BJ9QWG5EDY8YLN/9eGyHWH9kguZI6XYp3/5Oiz8bqSye8WPcVCB4cruXO8Yxrvi0XsIzhFglCw==",
+  "size": 6407132,
+  "version": "2.7.0"
 }
