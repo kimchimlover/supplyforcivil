@@ -1,11 +1,12 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.6.0.exe",
+  "file": "EnlistSubsidy-Setup-2.6.1.exe",
   "notes": [
-    "달 폴더에 자료를 모으고 완료율과 부족한 점을 보여 주는 첫 화면"
+    "문서보안이 달 폴더의 복사본을 잠가도 원래 파일에서 읽기",
+    "뒤로와 되돌리기 단추"
   ],
-  "sha256": "f2e1f0d75f09bc518a8d2f110bc610ff8bdc7021bf02021fc4c65ab24493f3a8",
-  "sig": "hBY1mUNR/Vr5rmEGz7H8ehVnSS32snZlqKtXTpEKlvJxo2VOa7fSenhQT699LWWtaGdbwZHJ3E4Ufqi/e9OcBA==",
-  "size": 5973548,
-  "version": "2.6.0"
+  "sha256": "66e4990972a3e9187de1a3eec8b03339e747ca00e1922d401cbaadcd1e71f5e4",
+  "sig": "x1PGzHnj0pFwHQ8srjbWtFsKZyiL/lWFPXNvUd4uMzkO8EuMGkw8dij3GA7Mw2wrFmNLizFt8rF1p8nAJnJwCQ==",
+  "size": 5993928,
+  "version": "2.6.1"
 }
