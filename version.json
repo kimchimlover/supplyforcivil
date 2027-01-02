@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.4.2.exe",
+  "file": "EnlistSubsidy-Setup-2.5.0.exe",
   "notes": [
-    "이름, 번호, 생년월일로 사람 찾기. 오타가 있어도 비슷한 사람을 보여 줌"
+    "파일 넣기, 확인하기, 저장하기 3단계로 줄인 새 화면"
   ],
-  "sha256": "30c36f20b021e28262123760c5291ab88e7d777e089af8d26e0923e15a94e727",
-  "sig": "hPklyRCxnjkkXosWsR501oiBk1aZ5wru3+HqP8I70/qAeZ6XZ77qoNj48KDGPx0pl24PuqdIOdxBIkEEblogBQ==",
-  "size": 6157188,
-  "version": "2.4.2"
+  "sha256": "a441555264807314e69f571f8f733e6ecb4ffd88846967390107d0958ab201eb",
+  "sig": "Snu7SlAMRQbwdexwQyvCOfPueEC0O9/TKgxr4IEHk8VhpL+F3ViM14KX49wkb6p5AKRS1znpVkxNbL5RPNjVAA==",
+  "size": 5896040,
+  "version": "2.5.0"
 }
