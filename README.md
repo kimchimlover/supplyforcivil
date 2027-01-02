@@ -4,7 +4,7 @@
 
 ## 1. 처음 설치
 
-가. [EnlistSubsidy-Setup-2.4.1.zip](https://github.com/kimchimlover/supplyforcivil/raw/main/EnlistSubsidy-Setup-2.4.1.zip)을 내려받아 압축을 풀고 `EnlistSubsidy-Setup-2.4.1.exe`를 실행
+가. [EnlistSubsidy-Setup-2.4.2.zip](https://github.com/kimchimlover/supplyforcivil/raw/main/EnlistSubsidy-Setup-2.4.2.zip)을 내려받아 압축을 풀고 `EnlistSubsidy-Setup-2.4.2.exe`를 실행
 
 나. ‘Windows의 PC 보호’ 창이 나오면 [추가 정보] → [실행]을 누름
 

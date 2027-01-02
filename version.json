@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.4.1.exe",
+  "file": "EnlistSubsidy-Setup-2.4.2.exe",
   "notes": [
-    "켜져 있으면 알아서 끄고 업데이트한 뒤, 하던 자료를 그대로 다시 열기"
+    "이름, 번호, 생년월일로 사람 찾기. 오타가 있어도 비슷한 사람을 보여 줌"
   ],
-  "sha256": "8ecefbe7f97868ce12120f12c296caa4755e798e15e55a5ece3143dd8b02006d",
-  "sig": "HhV3STYCWmk0YGKQMUvFFSyZangdFpgh5MWg3VK0jaO0M2BR2W40APf0ulzjPkHy5ZitjW/Ju2NXhRWiaVLBCw==",
-  "size": 6087060,
-  "version": "2.4.1"
+  "sha256": "30c36f20b021e28262123760c5291ab88e7d777e089af8d26e0923e15a94e727",
+  "sig": "hPklyRCxnjkkXosWsR501oiBk1aZ5wru3+HqP8I70/qAeZ6XZ77qoNj48KDGPx0pl24PuqdIOdxBIkEEblogBQ==",
+  "size": 6157188,
+  "version": "2.4.2"
 }
