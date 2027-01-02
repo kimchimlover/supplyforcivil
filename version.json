@@ -1,12 +1,13 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.6.2.exe",
+  "file": "EnlistSubsidy-Setup-2.6.3.exe",
   "notes": [
-    "지급내역 엑셀을 넣으면 받은 사람과 지급일을 한꺼번에 채우기",
-    "받은 사람과 지급일을 한 화면에서 끝내기"
+    "재등록 대상자를 코나 대상자 등록 양식에 그대로 저장",
+    "저장하기 화면에서 폴더 열기",
+    "설정에서 저장 폴더 고르기"
   ],
-  "sha256": "905daa95c449c853741c781c0ad1728d7a2ad6924ea12507a2f1eff228cf8021",
-  "sig": "FfLgweoKDDRq+74Xq6XEHe1n/9ZrEdv3Efe25pQnD9L4jS4aCzZau6LTM4nUY2x0wOGgPC3Gms+gcSQ4hCzwAg==",
-  "size": 6021597,
-  "version": "2.6.2"
+  "sha256": "b7044947bed8c1d143b32c5751111192a131b15aa691057697bc9fa5e8da9f3b",
+  "sig": "1YXR6fc9ZJeG1wY1ko6EuKbkeVvdfksmUTDwuvzNdsYymJZ31uGFxA8mxeBR3Nkg8UMYEpMzgABPUu3IARBeCA==",
+  "size": 6070721,
+  "version": "2.6.3"
 }
