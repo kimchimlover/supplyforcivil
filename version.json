@@ -1,13 +1,13 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.9.0.exe",
+  "file": "EnlistSubsidy-Setup-2.10.0.exe",
   "notes": [
-    "읍면동이 보낸 엑셀과 PDF를 함께 넣으면 신청자를 등록하고 취합 폴더에 서류를 정리합니다.",
-    "명단에서 사람을 누르면 서류 폴더를 바로 엽니다.",
-    "지난 보고 뒤에 지급된 예전 신청자가 누구인지, 몇 월 숫자가 바뀌었는지 보여 줍니다."
+    "[도움말]에 「처음 시작하기」가 생겨 필요한 설정을 하나씩 따라 하며 마칩니다.",
+    "신청 정리와 월말 결산을 실제 화면에서 누를 곳을 보며 따라 할 수 있습니다.",
+    "이미 끝낸 설정은 저절로 표시되고 다시 하지 않아도 됩니다."
   ],
-  "sha256": "88b82edffd10e083a4e8a1e773fd4cfe6fd8192c27421f822b68ba31473930a5",
-  "sig": "I8NjCxRum6iCTWqfvDx/KZ7eFYq6GBPtX3QhHpjNptZ0anM3LUQr7mIxmocUeTTWYZfEyxC4SQFlrqOLXhqVBA==",
-  "size": 7159887,
-  "version": "2.9.0"
+  "sha256": "8822839b820ed24c2d730220a7147741cd2dd6928f1e441cf67554e9faa70818",
+  "sig": "gRUTQrBv+bmDlmPR0ubEYx7pl2Z6/ymwjl8TDrtrmvZatXJsBFwvbyCOMvxAfH2SUo4Uauv4OjQDc+ORkwqPAg==",
+  "size": 7165324,
+  "version": "2.10.0"
 }
