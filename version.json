@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-31",
-  "file": "EnlistSubsidy-Setup-2.1.0.exe",
+  "date": "2027-01-02",
+  "file": "EnlistSubsidy-Setup-2.2.0.exe",
   "notes": [
-    "어떤 파일을 어떤 순서로 넣을지 6단계로 안내",
-    "받아야 할 코나 지급내역의 등록명을 화면에 표시",
-    "이름이 같은 지급내역 여러 개를 한꺼번에 넣을 수 있음"
+    "현황과 코나 목록 두 파일만으로 월별 지급현황 파일을 바로 저장",
+    "모두 지급된 등록 건은 저절로 반영하고, 일부만 지급된 건은 이름에 체크하거나 코나 「지급 내역」 창의 줄을 붙여 넣어 반영",
+    "엑셀 암호를 한 번 기억하면 다음 파일부터 묻지 않고 열기",
+    "코나 화면에서 누를 곳을 순서대로 안내하고, 같은 지급내역을 두 번 넣으면 알림"
   ],
-  "sha256": "aab68506e2d4638ec132ad9094e2e7b7d22512b2f401412cc324385b21fb200c",
-  "sig": "gZvgQSFE8RGgoG5/nQ2vdh8ZkW6uV/2zQQH+VfdzjaQsY0LsSssFo3bpWorAks9OQ3X5JcDGjqiyPd44RYdlDA==",
-  "size": 4914219,
-  "version": "2.1.0"
+  "sha256": "29193e0a7057bd92048722cf872140ce6ab0fa0fa71bdb4b3f4f9a961a0fb7ad",
+  "sig": "ZnRLHUfgsvLHW1ZP1Xo7yhn4BVSeMiUOQd5SJ6h3AA2MkzHZheW3Q31SfeinrYqz9xV4c2dBYwalkMU84cJYAA==",
+  "size": 5825651,
+  "version": "2.2.0"
 }
