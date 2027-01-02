@@ -1,13 +1,13 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.10.0.exe",
+  "file": "EnlistSubsidy-Setup-2.11.0.exe",
   "notes": [
-    "[도움말]에 「처음 시작하기」가 생겨 필요한 설정을 하나씩 따라 하며 마칩니다.",
-    "신청 정리와 월말 결산을 실제 화면에서 누를 곳을 보며 따라 할 수 있습니다.",
-    "이미 끝낸 설정은 저절로 표시되고 다시 하지 않아도 됩니다."
+    "지급일을 등록 건마다 넘기지 않고 표 하나에서 한꺼번에 적습니다.",
+    "홈에서 할 일과 현황을 한눈에 보고, 명단 표를 넓게 봅니다.",
+    "명단을 새 구조 엑셀로도 내보냅니다. 연월만 바꾸면 보고 숫자가 바뀝니다."
   ],
-  "sha256": "8822839b820ed24c2d730220a7147741cd2dd6928f1e441cf67554e9faa70818",
-  "sig": "gRUTQrBv+bmDlmPR0ubEYx7pl2Z6/ymwjl8TDrtrmvZatXJsBFwvbyCOMvxAfH2SUo4Uauv4OjQDc+ORkwqPAg==",
-  "size": 7165324,
-  "version": "2.10.0"
+  "sha256": "0ec110109a291ad45bb98b3054f0be56ab53dcec63722ddabb09cc80c6b58793",
+  "sig": "Qxy6amiAJxh1gX2CJPzY+89eXW27pfGfhMRIWK9Ccbwwtpdq6XYhCPMeg7dhbd0Eu3bQw8vODOhgzMWUfxhCDg==",
+  "size": 7442799,
+  "version": "2.11.0"
 }
