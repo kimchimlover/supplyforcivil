@@ -1,14 +1,13 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.8.0.exe",
+  "file": "EnlistSubsidy-Setup-2.9.0.exe",
   "notes": [
-    "켜면 신청 정리와 현황이 바로 보입니다. 월말 결산은 위쪽 메뉴로 옮겼습니다.",
-    "읍면동이 보낸 엑셀을 넣으면 신청일과 입영일만 적어 여러 명을 한 번에 등록합니다.",
-    "읍면동별로 신청, 덜 채움, 미지급 인원을 모아 봅니다.",
-    "코나 목록과 견주어 빠진 신청을 찾습니다."
+    "읍면동이 보낸 엑셀과 PDF를 함께 넣으면 신청자를 등록하고 취합 폴더에 서류를 정리합니다.",
+    "명단에서 사람을 누르면 서류 폴더를 바로 엽니다.",
+    "지난 보고 뒤에 지급된 예전 신청자가 누구인지, 몇 월 숫자가 바뀌었는지 보여 줍니다."
   ],
-  "sha256": "2103b9e30a3deecccfbbcb44daf77b1afa46e2d77cdbdc7cdfabe89b2da03602",
-  "sig": "2iIq9cf/aOhzTStEauN4/xSTc3XCCOtECs7zarv+Rx9g0DRajGrlhStgszXW2PnEeVUP+MKHSnMKHDhavD5NDQ==",
-  "size": 6637181,
-  "version": "2.8.0"
+  "sha256": "88b82edffd10e083a4e8a1e773fd4cfe6fd8192c27421f822b68ba31473930a5",
+  "sig": "I8NjCxRum6iCTWqfvDx/KZ7eFYq6GBPtX3QhHpjNptZ0anM3LUQr7mIxmocUeTTWYZfEyxC4SQFlrqOLXhqVBA==",
+  "size": 7159887,
+  "version": "2.9.0"
 }
