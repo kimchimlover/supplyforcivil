@@ -1,13 +1,11 @@
 {
   "date": "2027-01-02",
-  "file": "EnlistSubsidy-Setup-2.6.3.exe",
+  "file": "EnlistSubsidy-Setup-2.6.4.exe",
   "notes": [
-    "재등록 대상자를 코나 대상자 등록 양식에 그대로 저장",
-    "저장하기 화면에서 폴더 열기",
-    "설정에서 저장 폴더 고르기"
+    "저장한 파일 옆에 폴더 열기 단추를 넣음"
   ],
-  "sha256": "b7044947bed8c1d143b32c5751111192a131b15aa691057697bc9fa5e8da9f3b",
-  "sig": "1YXR6fc9ZJeG1wY1ko6EuKbkeVvdfksmUTDwuvzNdsYymJZ31uGFxA8mxeBR3Nkg8UMYEpMzgABPUu3IARBeCA==",
-  "size": 6070721,
-  "version": "2.6.3"
+  "sha256": "f845a034a1c3aef2156a6d6fb31de27ea7a5ee6ccf85ae65f4eddf43f382c881",
+  "sig": "CnqVQY8bJ3WDzPrSvFUdJc9RgvfPDPsvjffX85+UT5uwrk5zDONrgQ4wkI/Xk2m+8Ech9zqXE+JawpJaJByIDw==",
+  "size": 6070116,
+  "version": "2.6.4"
 }
